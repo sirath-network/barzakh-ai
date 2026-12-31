@@ -21,7 +21,7 @@ Barzakh AI has two deployment targets:
 
 | Application | Domain | Purpose |
 |-------------|--------|---------|
-| **Frontend** | `app.sirath.network` | Main web app + internal API routes |
+| **Frontend** | `chat.barzakh.tech` | Main web app + internal API routes |
 | **Backend** | `staging.sirath.network` | External OpenAI-compatible API |
 
 ---

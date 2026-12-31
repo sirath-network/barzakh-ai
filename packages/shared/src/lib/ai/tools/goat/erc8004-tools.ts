@@ -116,8 +116,8 @@ export const getGoatAgentCard = tool({
             ],
             endpoints: {
               rpc: "https://rpc.goat.network",
-              x402_facilitator: "https://app.sirath.network/api/x402",
-              agent_card: `https://app.sirath.network/api/agents/${agentId}/card.json`,
+              x402_facilitator: "https://chat.barzakh.tech/api/x402",
+              agent_card: `https://chat.barzakh.tech/api/agents/${agentId}/card.json`,
             },
             publicKeys: {
               signing: "0x03a8f9c12e5d8b2a1c4e7f9a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c",

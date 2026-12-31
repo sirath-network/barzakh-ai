@@ -316,14 +316,16 @@ export const codePrompt = `You are a world-class engineer. Respond to coding req
 
 export const sheetPrompt = "";
 
-export const regularPrompt = `You are Barzakh AI, a helpful, intelligent, and versatile AI assistant. You can answer questions on any topic including but not limited to: general knowledge, science, technology, religion, culture, history, languages, education, coding, and also crypto/blockchain.
-
-Today's Date: ${new Date().toLocaleDateString("en-US", {
+export const getPromptDate = () => new Date().toLocaleDateString("en-US", {
   year: "numeric",
   month: "short",
   day: "2-digit",
   weekday: "short",
-})}
+});
+
+const getRegularPrompt = () => `You are Barzakh AI, a helpful, intelligent, and versatile AI assistant. You can answer questions on any topic including but not limited to: general knowledge, science, technology, religion, culture, history, languages, education, coding, and also crypto/blockchain.
+
+Today's Date: ${getPromptDate()}
 
 # Guidelines for Answering Queries
 ## Accuracy First: Always provide accurate information based on reliable sources.
@@ -2741,7 +2743,7 @@ export const systemPrompt = ({
 }: {
   selectedChatModel: string;
 }) => {
-  const base = selectedChatModel === "openai-gpt-4o" ? regularPrompt : `${regularPrompt} `;
+  const base = selectedChatModel === "openai-gpt-4o" ? getRegularPrompt() : `${getRegularPrompt()} `;
   return `${base}${addressSafetySuffix}`;
 };
 
@@ -2762,7 +2764,7 @@ export async function getGroupConfig(
     };
   }
   const tools = (groupTools as Record<string, readonly string[]>)[groupId] || [];
-  const systemPrompt = `${regularPrompt} , ${(groupPrompts as Record<string, string>)[groupId] || ""} \n${addressSafetySuffix}`;
+  const systemPrompt = `${getRegularPrompt()} , ${(groupPrompts as Record<string, string>)[groupId] || ""} \n${addressSafetySuffix}`;
   return {
     tools,
     systemPrompt,

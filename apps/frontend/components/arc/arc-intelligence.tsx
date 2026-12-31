@@ -540,8 +540,9 @@ export function ArcIntelligence({ receiptHash }: { receiptHash?: string }) {
 		} catch (e: any) {
 			let message = e instanceof Error ? e.message : "Request failed";
 			// Handle ZodError directly or JSON-stringified error array
-			if (e?.errors && Array.isArray(e.errors) && e.errors[0]?.message) {
-				message = e.errors[0].message;
+			const issues = e?.issues ?? e?.errors;
+			if (Array.isArray(issues) && issues[0]?.message) {
+				message = issues[0].message;
 			} else if (typeof message === "string" && message.startsWith("[") && message.includes('"message"')) {
 				try {
 					const parsed = JSON.parse(message);

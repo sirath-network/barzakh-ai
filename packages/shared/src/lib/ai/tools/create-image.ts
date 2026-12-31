@@ -113,7 +113,7 @@ async function generateOpenRouterImage(
     headers: {
       Authorization: `Bearer ${config.apiKey}`,
       "Content-Type": "application/json",
-      "HTTP-Referer": process.env.OPENROUTER_REFERER || "https://app.sirath.network",
+      "HTTP-Referer": process.env.OPENROUTER_REFERER || "https://chat.barzakh.tech",
       "X-Title": process.env.OPENROUTER_APP_TITLE || "Barzakh AI",
     },
     body: JSON.stringify(body),

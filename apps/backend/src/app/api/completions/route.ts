@@ -35,9 +35,11 @@ export async function POST(request: Request) {
     } = validatedData;
 
     const languageModel = myProvider.languageModel(model);
-    const { tools: activeTools, systemPrompt } = await getGroupConfig(
+    const { tools, systemPrompt } = await getGroupConfig(
       "on_chain"
     );
+
+    const activeTools = tools.filter((name): name is keyof typeof allTools => Object.hasOwn(allTools, name));
 
     const system_fingerprint = process.env.VERCEL_GIT_COMMIT_SHA || "";
 
@@ -48,7 +50,7 @@ export async function POST(request: Request) {
         system: systemPrompt,
         prompt: prompt,
         maxSteps: 10,
-        experimental_activeTools: [...activeTools],
+        experimental_activeTools: activeTools,
         tools: allTools,
         maxTokens: max_tokens,
         temperature: temperature,
@@ -86,7 +88,7 @@ export async function POST(request: Request) {
             system: systemPrompt,
             prompt: prompt,
             maxSteps: 10,
-            experimental_activeTools: [...activeTools],
+            experimental_activeTools: activeTools,
             onChunk: async ({ chunk }) => {
               // MAKE THIS INTO OPENAI API STANDARD MESSAGE AND PUSH IN CONTROLLER
               // IF YOU WANT TO SEND TOOL INFORMATION
@@ -155,7 +157,7 @@ export async function POST(request: Request) {
   } catch (error) {
     if (error instanceof z.ZodError) {
       return new Response(
-        JSON.stringify({ error: "Invalid request", details: error.errors }),
+        JSON.stringify({ error: "Invalid request", details: error.issues }),
         {
           status: 400,
           headers: { "Content-Type": "application/json" },

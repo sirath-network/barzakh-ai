@@ -9,7 +9,7 @@ import { after } from "next/server";
 import { z } from "zod";
 import { auth } from "@/app/(auth)/auth";
 import { myProvider, isModelAvailableForTier, getFallbackModelForTier, type SubscriptionTier } from "@barzakh/shared/lib/ai/models";
-import { allTools, getGroupConfig } from "@barzakh/shared/lib/ai/prompts";
+import { allTools, getGroupConfig, getPromptDate } from "@barzakh/shared/lib/ai/prompts";
 import { classifyIntent, type IntentClassification, FORCED_MODEL_BY_GROUP } from "@barzakh/shared/lib/ai/intent-classifier";
 import { createFourMemeBuyTool, createFourMemeSellTool, createFourMemeLaunchTool, quoteFourMemeBuyTool, quoteFourMemeSellTool } from "@/lib/ai/tools/fourmeme-executor";
 import { createGetAgentWalletInfoTool, createGetAgentTokenBalanceTool } from "@/lib/ai/tools/agent-tools";
@@ -789,7 +789,7 @@ export async function POST(request: Request) {
       };
     } else if (isFastRealtimeSearch) {
       tools = ["webSearch"];
-      systemPrompt = "You are Barzakh AI. Fast search mode: answer current-info questions accurately and comprehensively. Use 1-2 webSearch queries with topics ['general'], searchDepth ['advanced'], and maxResults [5]. Synthesize the retrieved web results clearly with key facts, dates, roadmap context, and official statements. If an exact date is not yet confirmed, provide the current status, testnet progress, expected timeline, and latest known estimates found in the search results instead of giving up. Do not call wallet, chain, subscription, market, or image tools.";
+      systemPrompt = `Today is ${getPromptDate()}. You are Barzakh AI. Fast search mode: answer current-info questions accurately and comprehensively. Use 1-2 webSearch queries with topics ['general'], searchDepth ['advanced'], and maxResults [5]. Synthesize the retrieved web results clearly with key facts, dates, roadmap context, and official statements. If an exact date is not yet confirmed, provide the current status, testnet progress, expected timeline, and latest known estimates found in the search results instead of giving up. Do not call wallet, chain, subscription, market, or image tools.`;
       effectiveGroup = "search";
       classificationResult = {
         primaryIntent: "search",

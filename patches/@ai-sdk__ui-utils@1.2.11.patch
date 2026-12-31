@@ -1,0 +1,58 @@
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -1629,5 +1629,9 @@
+   const useReferences = (_a = options == null ? void 0 : options.useReferences) != null ? _a : false;
+   return jsonSchema(
+-    (0, import_zod_to_json_schema.default)(zodSchema2, {
++    zodSchema2.toJSONSchema ? zodSchema2.toJSONSchema({
++      target: "draft-7",
++      io: "input",
++      reused: useReferences ? "ref" : "inline"
++    }) : (0, import_zod_to_json_schema.default)(zodSchema2, {
+       $refStrategy: useReferences ? "root" : "none",
+       target: "jsonSchema7"
+--- a/dist/index.mjs
++++ b/dist/index.mjs
+@@ -1573,5 +1573,9 @@
+   const useReferences = (_a = options == null ? void 0 : options.useReferences) != null ? _a : false;
+   return jsonSchema(
+-    zodToJsonSchema(zodSchema2, {
++    zodSchema2.toJSONSchema ? zodSchema2.toJSONSchema({
++      target: "draft-7",
++      io: "input",
++      reused: useReferences ? "ref" : "inline"
++    }) : zodToJsonSchema(zodSchema2, {
+       $refStrategy: useReferences ? "root" : "none",
+       target: "jsonSchema7"
+--- a/dist/index.d.ts
++++ b/dist/index.d.ts
+@@ -776,5 +776,5 @@
+     };
+ }): Schema<OBJECT>;
+-declare function asSchema<OBJECT>(schema: z.Schema<OBJECT, z.ZodTypeDef, any> | Schema<OBJECT>): Schema<OBJECT>;
++declare function asSchema<OBJECT>(schema: z.ZodType<OBJECT> | Schema<OBJECT>): Schema<OBJECT>;
+ 
+ declare function shouldResubmitMessages({ originalMaxToolInvocationStep, originalMessageCount, maxSteps, messages, }: {
+@@ -808,5 +808,5 @@
+ }): void;
+ 
+-declare function zodSchema<OBJECT>(zodSchema: z.Schema<OBJECT, z.ZodTypeDef, any>, options?: {
++declare function zodSchema<OBJECT>(zodSchema: z.ZodType<OBJECT>, options?: {
+     /**
+      * Enables support for references in the schema.
+--- a/dist/index.d.mts
++++ b/dist/index.d.mts
+@@ -776,5 +776,5 @@
+     };
+ }): Schema<OBJECT>;
+-declare function asSchema<OBJECT>(schema: z.Schema<OBJECT, z.ZodTypeDef, any> | Schema<OBJECT>): Schema<OBJECT>;
++declare function asSchema<OBJECT>(schema: z.ZodType<OBJECT> | Schema<OBJECT>): Schema<OBJECT>;
+ 
+ declare function shouldResubmitMessages({ originalMaxToolInvocationStep, originalMessageCount, maxSteps, messages, }: {
+@@ -808,5 +808,5 @@
+ }): void;
+ 
+-declare function zodSchema<OBJECT>(zodSchema: z.Schema<OBJECT, z.ZodTypeDef, any>, options?: {
++declare function zodSchema<OBJECT>(zodSchema: z.ZodType<OBJECT>, options?: {
+     /**
+      * Enables support for references in the schema.

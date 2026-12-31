@@ -1,0 +1,23 @@
+{
+  "name": "@barzakh/ai-sdk-v4-utils",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI SDK 4 synchronous validation APIs with provider-utils 3 networking",
+  "main": "./index.cjs",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    },
+    "./test": {
+      "import": "./test.mjs",
+      "require": "./test.cjs"
+    }
+  },
+  "dependencies": {
+    "@ai-sdk/provider": "1.1.3",
+    "@ai-sdk/provider-utils": "3.0.49",
+    "zod": "4.6.7"
+  }
+}

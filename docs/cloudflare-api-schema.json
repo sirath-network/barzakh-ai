@@ -11,7 +11,7 @@
   },
   "servers": [
     {
-      "url": "https://app.sirath.network",
+      "url": "https://chat.barzakh.tech",
       "description": "Frontend (Main Application)"
     }
   ],

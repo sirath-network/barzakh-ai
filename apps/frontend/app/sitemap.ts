@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = "https://app.sirath.network";
+    const baseUrl = "https://chat.barzakh.tech";
     return [
         {
             url: baseUrl,

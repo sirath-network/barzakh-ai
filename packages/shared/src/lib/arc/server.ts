@@ -734,7 +734,7 @@ export async function handleAnalysisRequest(req: Request) {
 				? error.message
 				: "Unable to validate or process the Arc request. Retry the same receipt if you already paid.";
 		if (error instanceof ZodError) {
-			const first = error.errors[0];
+			const first = error.issues[0];
 			if (first) {
 				if (first.path.includes("prompt") && first.code === "too_big") {
 					message =

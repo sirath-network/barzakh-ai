@@ -1,0 +1,74 @@
+--- a/dist/index.d.ts
++++ b/dist/index.d.ts
+@@ -2315,5 +2315,5 @@
+ declare const text: () => Output<string, string>;
+ declare const object: <OUTPUT>({ schema: inputSchema, }: {
+-    schema: z.Schema<OUTPUT, z.ZodTypeDef, any> | Schema<OUTPUT>;
++    schema: z.ZodType<OUTPUT> | Schema<OUTPUT>;
+ }) => Output<OUTPUT, DeepPartial<OUTPUT>>;
+ 
+@@ -3297,5 +3297,5 @@
+ The schema of the object that the model should generate.
+    */
+-    schema: z.Schema<OBJECT, z.ZodTypeDef, any> | Schema<OBJECT>;
++    schema: z.ZodType<OBJECT> | Schema<OBJECT>;
+     /**
+ Optional name of the output that should be generated.
+@@ -3368,5 +3368,5 @@
+ The element schema of the array that the model should generate.
+ */
+-    schema: z.Schema<ELEMENT, z.ZodTypeDef, any> | Schema<ELEMENT>;
++    schema: z.ZodType<ELEMENT> | Schema<ELEMENT>;
+     /**
+ Optional name of the array that should be generated.
+@@ -3681,5 +3681,5 @@
+ The schema of the object that the model should generate.
+ */
+-    schema: z.Schema<OBJECT, z.ZodTypeDef, any> | Schema<OBJECT>;
++    schema: z.ZodType<OBJECT> | Schema<OBJECT>;
+     /**
+ Optional name of the output that should be generated.
+@@ -3758,5 +3758,5 @@
+ The element schema of the array that the model should generate.
+ */
+-    schema: z.Schema<ELEMENT, z.ZodTypeDef, any> | Schema<ELEMENT>;
++    schema: z.ZodType<ELEMENT> | Schema<ELEMENT>;
+     /**
+ Optional name of the array that should be generated.
+--- a/dist/index.d.mts
++++ b/dist/index.d.mts
+@@ -2315,5 +2315,5 @@
+ declare const text: () => Output<string, string>;
+ declare const object: <OUTPUT>({ schema: inputSchema, }: {
+-    schema: z.Schema<OUTPUT, z.ZodTypeDef, any> | Schema<OUTPUT>;
++    schema: z.ZodType<OUTPUT> | Schema<OUTPUT>;
+ }) => Output<OUTPUT, DeepPartial<OUTPUT>>;
+ 
+@@ -3297,5 +3297,5 @@
+ The schema of the object that the model should generate.
+    */
+-    schema: z.Schema<OBJECT, z.ZodTypeDef, any> | Schema<OBJECT>;
++    schema: z.ZodType<OBJECT> | Schema<OBJECT>;
+     /**
+ Optional name of the output that should be generated.
+@@ -3368,5 +3368,5 @@
+ The element schema of the array that the model should generate.
+ */
+-    schema: z.Schema<ELEMENT, z.ZodTypeDef, any> | Schema<ELEMENT>;
++    schema: z.ZodType<ELEMENT> | Schema<ELEMENT>;
+     /**
+ Optional name of the array that should be generated.
+@@ -3681,5 +3681,5 @@
+ The schema of the object that the model should generate.
+ */
+-    schema: z.Schema<OBJECT, z.ZodTypeDef, any> | Schema<OBJECT>;
++    schema: z.ZodType<OBJECT> | Schema<OBJECT>;
+     /**
+ Optional name of the output that should be generated.
+@@ -3758,5 +3758,5 @@
+ The element schema of the array that the model should generate.
+ */
+-    schema: z.Schema<ELEMENT, z.ZodTypeDef, any> | Schema<ELEMENT>;
++    schema: z.ZodType<ELEMENT> | Schema<ELEMENT>;
+     /**
+ Optional name of the array that should be generated.

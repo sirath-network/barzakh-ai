@@ -8,7 +8,7 @@ const getBannerUrl = (): string => {
   if (publicUrl && !publicUrl.includes("localhost")) {
     return `${publicUrl.replace(/\/$/, "")}/images/barzakh/banner/sirath-banner.png`;
   }
-  return "https://app.sirath.network/images/barzakh/banner/sirath-banner.png";
+  return "https://chat.barzakh.tech/images/barzakh/banner/sirath-banner.png";
 };
 
 /**
@@ -80,7 +80,7 @@ const generateEmailTemplate = (title: string, subtitle: string, contentHtml: str
                 <table role="presentation" border="0" cellpadding="0" cellspacing="0" align="center" style="margin: 0 auto 32px auto; text-align: center;">
                     <tr>
                         <td align="center" style="text-align: center; padding: 0 0 22px 0;">
-                            <a href="https://app.sirath.network" target="_blank" style="text-decoration: none; display: block;">
+                            <a href="https://chat.barzakh.tech" target="_blank" style="text-decoration: none; display: block;">
                                 <img 
                                     src="${bannerUrl}" 
                                     alt="Sirath Network" 

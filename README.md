@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://app.sirath.network"><img src="https://img.shields.io/badge/🚀_Live_App-app.sirath.network-ede8e8?style=for-the-badge" alt="Live App"></a>&nbsp;
+  <a href="https://chat.barzakh.tech"><img src="https://img.shields.io/badge/🚀_Live_App-chat.barzakh.tech-ede8e8?style=for-the-badge" alt="Live App"></a>&nbsp;
   <a href="#-monad-metropolis-hackathon-showcase"><img src="https://img.shields.io/badge/⚡_Monad_Showcase-Explore-ede8e8?style=for-the-badge" alt="Monad Showcase"></a>&nbsp;
   <a href="./docs/WHITEPAPER.md"><img src="https://img.shields.io/badge/📄_Whitepaper-Read-ede8e8?style=for-the-badge" alt="Whitepaper"></a>
 </p>
@@ -35,15 +35,15 @@
 
 > **AI market intelligence should have skin-in-the-game and cryptographic provenance. Barzakh AI introduces the Proof of Intelligence protocol on Arc Mainnet — combining sub-cent native USDC micropayments (0.002 USDC) with immutable, public on-chain verification receipts.**
 
-> **Arc Mainnet / Proof of Intelligence:** Live on Arc Mainnet (Chain ID: 5042). Paid AI briefings settled in native USDC (0.002 USDC), request-bound smart contracts, and verifiable cryptographic receipts. Open [/arc](https://app.sirath.network/arc) and read [ARC-MAINNET.md](docs/ARC-MAINNET.md).
+> **Arc Mainnet / Proof of Intelligence:** Live on Arc Mainnet (Chain ID: 5042). Paid AI briefings settled in native USDC (0.002 USDC), request-bound smart contracts, and verifiable cryptographic receipts. Open [/arc](https://chat.barzakh.tech/arc) and read [ARC-MAINNET.md](docs/ARC-MAINNET.md).
 
 ### 🏆 Targeted Track & Arc Ecosystem Alignment
 
 | Track / Focus | Target Architecture | Delivered Capability on Arc | Live Proof & Explorer Link |
 | :--- | :--- | :--- | :--- |
-| **PRIMARY TRACK** | **Arc Mainnet Applications & Agentic Finance** | Pay-Per-Query Native USDC Intelligence Desk | 0.002 USDC micropayment unlocks multi-perspective market intelligence (bull, bear, risk audit) with zero subscription lock-in. | [`app.sirath.network/arc`](https://app.sirath.network/arc) |
+| **PRIMARY TRACK** | **Arc Mainnet Applications & Agentic Finance** | Pay-Per-Query Native USDC Intelligence Desk | 0.002 USDC micropayment unlocks multi-perspective market intelligence (bull, bear, risk audit) with zero subscription lock-in. | [`chat.barzakh.tech/arc`](https://chat.barzakh.tech/arc) |
 | **Smart Contract Settlement** | **`BarzakhIntelligencePayments.sol`** | Trustless Micro-Settlement & Event Logging | Reentrancy-guarded smart contract deployed on Arc Mainnet recording invoice commitments and forwarding native USDC to merchant. | [`0xb4E4807A...F8EA` on Arc Explorer](https://explorer.arc.io/address/0xb4E4807ABf64AE60EeE36267Be653bF6F2B6F8EA) |
-| **Auditability & Provenance** | **Cryptographic Proof of Intelligence** | Immutable Public Receipts & 1080×1350 Share Cards | Every briefing binds prompt hash, settlement block, and model digest into a public receipt with downloadable high-res social cards. | [Arc Public Receipts](https://app.sirath.network/arc/receipts) |
+| **Auditability & Provenance** | **Cryptographic Proof of Intelligence** | Immutable Public Receipts & 1080×1350 Share Cards | Every briefing binds prompt hash, settlement block, and model digest into a public receipt with downloadable high-res social cards. | [Arc Public Receipts](https://chat.barzakh.tech/arc/receipts) |
 | **Frictionless Web3 UX** | **Dynamic SDK & Viem** | Universal Embedded & Injected Wallet Auth | 1-click onboarding with MetaMask, Rabby, Phantom, or email/social passkeys, native Arc network switching, and exact gas estimation. | [`components/arc/arc-intelligence.tsx`](apps/frontend/components/arc/arc-intelligence.tsx) |
 
 ---
@@ -101,7 +101,7 @@ sequenceDiagram
 
 ### 📋 Copy-Paste Prompts for Judges & Testers
 
-> **Test Live Now:** Open [app.sirath.network/arc](https://app.sirath.network/arc), connect an EVM wallet to Arc Mainnet with a few cents of native USDC, and try these prompts:
+> **Test Live Now:** Open [chat.barzakh.tech/arc](https://chat.barzakh.tech/arc), connect an EVM wallet to Arc Mainnet with a few cents of native USDC, and try these prompts:
 
 #### 1. Arc Network Competitive Moat & Infrastructure
 ```text
@@ -302,7 +302,7 @@ flowchart LR
 
 ### 🧪 Golden Test Prompts (Try on Chat Interface)
 
-Test these natural language commands directly on [app.sirath.network](https://app.sirath.network) to verify each targeted hackathon track and ecosystem capability:
+Test these natural language commands directly on [chat.barzakh.tech](https://chat.barzakh.tech) to verify each targeted hackathon track and ecosystem capability:
 
 #### 1. Spot Trading Track (Kuru On-Chain CLOB)
 - **L2 Order Book Depth Ladder**:
@@ -1153,7 +1153,7 @@ Barzakh AI provides **13 dedicated Somnia & DreamDEX tools** integrating Somnia 
 
 #### 🎯 Try It — Somnia & DreamDEX Natural Language Prompts
 
-> **Live at [app.sirath.network](https://app.sirath.network)** — test these prompts in the chat:
+> **Live at [chat.barzakh.tech](https://chat.barzakh.tech)** — test these prompts in the chat:
 
 ```text
 Show me the live prediction markets on DreamDEX
@@ -1318,7 +1318,7 @@ Barzakh AI provides **native BNB Chain (BSC) support**:
 
 #### 🎯 Try It — BNB Chain Use Cases
 
-> **Live at [app.sirath.network](https://app.sirath.network)** — paste any prompt below to test.
+> **Live at [chat.barzakh.tech](https://chat.barzakh.tech)** — paste any prompt below to test.
 
 ```
 Trade 100 USDC on Base for BNB
@@ -1416,7 +1416,7 @@ flowchart LR
 
 ### 🎯 Try It — Monad Use Cases
 
-> **Live at [app.sirath.network](https://app.sirath.network)** — paste any prompt below to test.
+> **Live at [chat.barzakh.tech](https://chat.barzakh.tech)** — paste any prompt below to test.
 
 #### 💰 Portfolio & Balances
 ```
@@ -1497,7 +1497,7 @@ mantle · sonic · zcash
 
 #### 🎯 Try It — Arkham Intelligence Use Cases
 
-> **Live at [app.sirath.network](https://app.sirath.network)** — paste any prompt below to test.
+> **Live at [chat.barzakh.tech](https://chat.barzakh.tech)** — paste any prompt below to test.
 
 ##### 🐳 Whale Tracking
 ```
@@ -1568,7 +1568,7 @@ Barzakh AI provides **12 dedicated Mantle tools** for comprehensive interaction 
 
 #### 🎯 Try It — Mantle Use Cases
 
-> **Live at [app.sirath.network](https://app.sirath.network)** — paste any prompt below to test.
+> **Live at [chat.barzakh.tech](https://chat.barzakh.tech)** — paste any prompt below to test.
 
 ```
 What is the MNT balance of 0x1234...?
@@ -1647,7 +1647,7 @@ flowchart LR
 
 #### 🎯 Try It — Shelby Use Cases
 
-> **Live at [app.sirath.network](https://app.sirath.network)** — paste any prompt below to test.
+> **Live at [chat.barzakh.tech](https://chat.barzakh.tech)** — paste any prompt below to test.
 
 ```
 Store "Hello World" on Shelby Protocol
@@ -1700,7 +1700,7 @@ RENAISS_X_API_SECRET=secret_1, secret_2, secret_3
 
 #### 🎯 Try It — Renaiss Use Cases
 
-> **Live at [app.sirath.network](https://app.sirath.network)** — paste any prompt below to test.
+> **Live at [chat.barzakh.tech](https://chat.barzakh.tech)** — paste any prompt below to test.
 
 ##### 🔍 Marketplace Search & Pricing
 ```
@@ -2198,7 +2198,7 @@ vercel --prod
 
 | Environment | URL | Branch |
 |-------------|-----|--------|
-| Production | app.sirath.network | main |
+| Production | chat.barzakh.tech | main |
 | API | staging.sirath.network | main |
 
 ---

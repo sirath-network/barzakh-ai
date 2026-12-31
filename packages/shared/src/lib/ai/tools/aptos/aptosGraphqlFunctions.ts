@@ -27,7 +27,7 @@ async function fetchGraphQL(
           "Content-Type": "application/json",
           "Authorization": `Bearer ${apiKey}`,
           "Origin": process.env.NODE_ENV === 'production'
-            ? "https://app.sirath.network"
+            ? "https://chat.barzakh.tech"
             : "http://localhost:3000",
         },
         body: JSON.stringify({ query, variables }),

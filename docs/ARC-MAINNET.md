@@ -129,7 +129,7 @@ The prototype has no automatic refunds. If a provider fails after settlement, pr
 
 **Project:** Barzakh AI — Proof of Intelligence
 
-**Live URL after deployment:** https://app.sirath.network/arc
+**Live URL after deployment:** https://chat.barzakh.tech/arc
 
 **Public repo:** https://github.com/sirath-network/barzakh-ai
 

@@ -1,5 +1,6 @@
 "use client";
 
+import { CurrentYear } from "./current-year";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
@@ -234,7 +235,7 @@ export function LegalPageLayout({ title, lastUpdated, children, toc }: LegalPage
 
             <footer ref={footerRef} className="py-8 mt-20 border-t border-neutral-200/60 dark:border-neutral-800/60">
                 <div className="container max-w-5xl mx-auto px-6 flex justify-between items-center text-xs text-neutral-500">
-                    <span>&copy; {new Date().getFullYear()} Barzakh AI</span>
+                    <span>&copy; <CurrentYear initialYear={new Date().getFullYear()} /> Barzakh AI</span>
                     <div className="flex gap-4">
                         <Link href="/privacy-policy" className="hover:text-neutral-900 dark:hover:text-neutral-300 transition-colors">Privacy Policy</Link>
                         <Link href="/terms-of-service" className="hover:text-neutral-900 dark:hover:text-neutral-300 transition-colors">Terms of Service</Link>
